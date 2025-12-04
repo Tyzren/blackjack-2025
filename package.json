@@ -1,0 +1,52 @@
+{
+  "name": "blackjack-game",
+  "version": "1.0.0",
+  "description": "Full-stack blackjack game with Next.js and Firebase",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test:1": "ts-node src/lib/game/__tests__/1.test.ts",
+    "test:2": "ts-node src/lib/game/__tests__/2.test.ts",
+    "test:3": "ts-node src/lib/game/__tests__/3.test.ts",
+    "test:4": "ts-node src/lib/game/__tests__/4.test.ts",
+    "test:5": "ts-node src/lib/game/__tests__/5.test.ts",
+    "test:6": "ts-node src/lib/game/__tests__/6.test.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tyzren/Black-Jack.git"
+  },
+  "keywords": [
+    "blackjack",
+    "game",
+    "nextjs",
+    "firebase"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Tyzren/Black-Jack/issues"
+  },
+  "homepage": "https://github.com/Tyzren/Black-Jack#readme",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "firebase": "^10.14.1",
+    "next": "^14.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.0",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^14.2.0",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^3.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
